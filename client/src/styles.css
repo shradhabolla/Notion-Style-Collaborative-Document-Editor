@@ -1,0 +1,7 @@
+
+/* minimal styles */
+body { font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; }
+.editor-container { max-width: 900px; margin: 32px auto; }
+.toolbar { display:flex; gap:8px; margin-bottom:8px; }
+.user-badges { display:flex; gap:8px; align-items:center; }
+.badge { padding:6px 8px; border-radius:999px; font-weight:600; color:white; }
